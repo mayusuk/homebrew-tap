@@ -5,20 +5,20 @@
 class AgentLoop < Formula
   desc "Runs a GitHub project's development loop with coding agents"
   homepage "https://github.com/mayusuk/agent-loop"
-  version "0.1.0"
+  version "0.2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.1.0/agent-loop_0.1.0_darwin_amd64.tar.gz"
-      sha256 "9b34406f10c80f5017d3a0a502a6efb2bfa6779cc56d8aaef0e08053e260dda9"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.2.0/agent-loop_0.2.0_darwin_amd64.tar.gz"
+      sha256 "3696a51bbec433389ad28d749fb27ea2e5f61aae2de79ea8b857bc2635245fb9"
 
       define_method(:install) do
         bin.install "agent-loop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.1.0/agent-loop_0.1.0_darwin_arm64.tar.gz"
-      sha256 "56d6b78da44f41adfa825f3a84cdb8ac90deec368eb3a2e87d8cff8667bfa2be"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.2.0/agent-loop_0.2.0_darwin_arm64.tar.gz"
+      sha256 "595343f5f4cee7200f1caaa0b91a7c855a1719954b7f5c9a38e975a9a975ebf5"
 
       define_method(:install) do
         bin.install "agent-loop"
@@ -28,15 +28,15 @@ class AgentLoop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.1.0/agent-loop_0.1.0_linux_amd64.tar.gz"
-      sha256 "f96450ed3f91d8e4b2039862eb27e1b2d8d56e0df9d35d4647a08f0a113712e0"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.2.0/agent-loop_0.2.0_linux_amd64.tar.gz"
+      sha256 "e0e240d08e766ee7585bbb55ccb0d9a94efd8222d121269ac6b5438507228fcd"
       define_method(:install) do
         bin.install "agent-loop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.1.0/agent-loop_0.1.0_linux_arm64.tar.gz"
-      sha256 "0cb5cf32c034f310e5501d0388905f1d33e81f47a5381f7928806b446959663b"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.2.0/agent-loop_0.2.0_linux_arm64.tar.gz"
+      sha256 "56e8ce47c334ec9494c68c7629d31adb31c2369bcced43a60c1dfe55a98943c8"
       define_method(:install) do
         bin.install "agent-loop"
       end
