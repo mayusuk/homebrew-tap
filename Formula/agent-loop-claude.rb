@@ -5,20 +5,20 @@
 class AgentLoopClaude < Formula
   desc "Starter stage handlers for agent-loop that run Claude Code"
   homepage "https://github.com/mayusuk/agent-loop/tree/main/handlers"
-  version "0.3.0"
+  version "0.4.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.3.0/agent-loop-claude_0.3.0_darwin_amd64.tar.gz"
-      sha256 "2d06dd4539db567eb79474bcfde58a0ccfd7a74e861d6cc9f4f1eb653cd23178"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.4.0/agent-loop-claude_0.4.0_darwin_amd64.tar.gz"
+      sha256 "4de5758dff5ab825e4ed344fdf6d0148cf32767887a6c142d7f52d407e462fe8"
 
       define_method(:install) do
         bin.install "agent-loop-claude"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.3.0/agent-loop-claude_0.3.0_darwin_arm64.tar.gz"
-      sha256 "3eee48c1ae06fac457244a78cbe0d58e86e43e272ad792a76b4b4ecdeaf36e93"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.4.0/agent-loop-claude_0.4.0_darwin_arm64.tar.gz"
+      sha256 "61c526fcc3f11dc7002780e2417b3ae28a447cb54b5e7f6cdfcb44a004c5289e"
 
       define_method(:install) do
         bin.install "agent-loop-claude"
@@ -28,15 +28,15 @@ class AgentLoopClaude < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.3.0/agent-loop-claude_0.3.0_linux_amd64.tar.gz"
-      sha256 "6596d2b157cde03f8a82803aa15970a9259d158b3be0c99cab921f4d54c93297"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.4.0/agent-loop-claude_0.4.0_linux_amd64.tar.gz"
+      sha256 "02c2363d6824daf39a3320c65bf1ff2246ee5babb7a872654dc1d7416a0eb15b"
       define_method(:install) do
         bin.install "agent-loop-claude"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/mayusuk/agent-loop/releases/download/v0.3.0/agent-loop-claude_0.3.0_linux_arm64.tar.gz"
-      sha256 "872003d7c66dc68dcc9fea0bb52134e2b31d357b9dcb75cdfc55f4622ab1336e"
+      url "https://github.com/mayusuk/agent-loop/releases/download/v0.4.0/agent-loop-claude_0.4.0_linux_arm64.tar.gz"
+      sha256 "80230af38fc6a982d2822ef2a92ef9d1ce6ed7e04cb4e385f9beafb310a6f38c"
       define_method(:install) do
         bin.install "agent-loop-claude"
       end
